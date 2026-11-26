@@ -7,3 +7,5 @@ jaxtyping
 beartype
 numpy
 scikit-learn
+pandas
+tqdm
